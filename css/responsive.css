@@ -1,0 +1,85 @@
+/* Additional Responsive Styles */
+@media (max-width: 1199.98px) {
+    .skill .progress {
+        height: 15px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .sticky-lg-top.vh-100 {
+        height: auto !important;
+        position: relative;
+        margin-bottom: 2rem;
+    }
+    
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    .profile-section img {
+        max-width: 200px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .title {
+        font-size: 2rem;
+    }
+    
+    .typed-text-output {
+        font-size: 1.2rem;
+    }
+    
+    .progress {
+        height: 12px;
+    }
+    
+    .d-flex.bg-secondary {
+        padding: 1.5rem !important;
+    }
+    
+    .display-5 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .btn-square {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .col-sm-6 {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+    
+    .mb-4 {
+        margin-bottom: 1rem !important;
+    }
+    
+    .py-5 {
+        padding-top: 2rem !important;
+        padding-bottom: 2rem !important;
+    }
+    
+    .title {
+        font-size: 1.75rem;
+        margin-bottom: 1.5rem !important;
+    }
+}
+
+/* Make form controls match the dark tech theme */
+.form-control.bg-secondary,
+.form-control.bg-dark,
+.form-control.border-0.bg-secondary {
+    background: rgba(255,255,255,0.03) !important;
+    color: var(--light) !important;
+    border-radius: .25rem;
+}
+
+.portfolio-btn a .bi {
+    color: var(--light);
+}
